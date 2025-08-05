@@ -1,0 +1,20 @@
+{
+  "name": "compression",
+  "version": "1.0.0",
+  "description": "A compression algorithm I thought of at two am",
+  "homepage": "https://github.com/Zzza38/compression#readme",
+  "bugs": {
+    "url": "https://github.com/Zzza38/compression/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zzza38/compression.git"
+  },
+  "license": "MIT",
+  "author": "Zzza38",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  }
+}
